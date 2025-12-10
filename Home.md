@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 |Gerrard Schneider Yovanny Nivia Segura|gnivias@unal.edu.co|
 |Juan David Rodriguez Preciado|juarodriguezpr@unal.edu.co|
-|Alejandro Trujillo Montenegro|altrujillo@unal.edu.co|
+
 # Introducción
 La producción agrícola local depende del clima. Las plantas reaccionan a cambios de temperatura, humedad, luz y agua. La rúcula necesita un ambiente fresco, con humedad estable y buena iluminación. Muchos cultivos no cuentan con herramientas para medir o controlar estas condiciones. Esto afecta su crecimiento.
 
