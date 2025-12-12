@@ -26,3 +26,6 @@ A continuación el póster de nuestro invernadero portátil:
 
 
 # Video
+
+https://github.com/user-attachments/assets/20c959bb-0210-4453-a908-38d772e3223a
+
