@@ -20,9 +20,9 @@ A continuación el póster de nuestro invernadero portátil:
 
 ![Poster invernadero](https://github.com/user-attachments/assets/a281af3f-e663-4c3e-a1c0-797808e7e484)
 
-
-
 # Banner
+
+![Inv  Port](https://github.com/user-attachments/assets/ae77b67d-20f1-4547-9e6d-7a0150b54f89)
 
 
 # Video
